@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — WPFixPro</title>
+  <meta name="description" content="Recent WordPress design projects and fix case studies — sites we've built, rescued, and optimized." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">W</span>
+        <span class="logo-text">WPFixPro</span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta">Get a Quote</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Portfolio</div>
+      <span class="eyebrow">Recent Work</span>
+      <h1>Sites we've designed, fixed, and shipped</h1>
+      <p>A selection of recent WordPress projects across design, performance, and rescue work.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="fix">Fixes</button>
+        <button class="filter-btn" data-filter="speed">Speed</button>
+        <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Item 1 -->
+        <article class="portfolio-item" data-category="design">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#2271b1"/>
+              <rect x="40" y="50" width="160" height="14" rx="3" fill="#ffffff" opacity="0.9"/>
+              <rect x="40" y="74" width="220" height="8" rx="2" fill="#ffffff" opacity="0.5"/>
+              <rect x="40" y="88" width="180" height="8" rx="2" fill="#ffffff" opacity="0.5"/>
+              <rect x="40" y="120" width="100" height="34" rx="6" fill="#f0b849"/>
+              <rect x="260" y="40" width="110" height="160" rx="10" fill="#ffffff" opacity="0.15"/>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Design</span>
+            <h3>Northwind Studio</h3>
+            <p>Full custom WordPress redesign for a creative agency. Conversion +38%.</p>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="portfolio-item" data-category="fix">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#1d2327"/>
+              <rect x="30" y="30" width="340" height="190" rx="10" fill="#2c3338"/>
+              <circle cx="55" cy="55" r="6" fill="#ff5f56"/>
+              <circle cx="75" cy="55" r="6" fill="#ffbd2e"/>
+              <circle cx="95" cy="55" r="6" fill="#27c93f"/>
+              <rect x="50" y="90" width="200" height="10" rx="2" fill="#f0b849"/>
+              <rect x="50" y="110" width="280" height="6" rx="2" fill="#646970"/>
+              <rect x="50" y="124" width="240" height="6" rx="2" fill="#646970"/>
+              <rect x="50" y="160" width="120" height="30" rx="5" fill="#00a32a" opacity="0.8"/>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Bug Fix</span>
+            <h3>Critical Error Recovery</h3>
+            <p>Restored a hacked WooCommerce site. Cleaned malware in under 4 hours.</p>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="portfolio-item" data-category="speed">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#f6f7f7"/>
+              <circle cx="200" cy="135" r="80" fill="none" stroke="#dcdcde" stroke-width="14"/>
+              <path d="M 200 55 A 80 80 0 1 1 130 175" fill="none" stroke="#00a32a" stroke-width="14" stroke-linecap="round"/>
+              <text x="200" y="145" font-family="Arial" font-weight="800" font-size="40" text-anchor="middle" fill="#1d2327">98</text>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Speed</span>
+            <h3>From 42 → 98 PageSpeed</h3>
+            <p>Optimized a content-heavy blog. Load time dropped from 6.2s to 1.3s.</p>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article class="portfolio-item" data-category="ecommerce">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#f0b849"/>
+              <rect x="40" y="40" width="100" height="100" rx="8" fill="#ffffff"/>
+              <rect x="150" y="40" width="100" height="100" rx="8" fill="#ffffff" opacity="0.85"/>
+              <rect x="260" y="40" width="100" height="100" rx="8" fill="#ffffff" opacity="0.7"/>
+              <rect x="40" y="160" width="320" height="14" rx="3" fill="#1d2327"/>
+              <rect x="40" y="184" width="220" height="8" rx="2" fill="#1d2327" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">E-commerce</span>
+            <h3>Bloom &amp; Co. Shop</h3>
+            <p>WooCommerce build with custom checkout. Revenue +52% in first quarter.</p>
+          </div>
+        </article>
+
+        <!-- Item 5 -->
+        <article class="portfolio-item" data-category="design">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#135e96"/>
+              <rect x="0" y="0" width="400" height="60" fill="#0a3d62"/>
+              <rect x="40" y="22" width="80" height="14" rx="3" fill="#ffffff"/>
+              <rect x="220" y="22" width="40" height="14" rx="3" fill="#ffffff" opacity="0.6"/>
+              <rect x="270" y="22" width="40" height="14" rx="3" fill="#ffffff" opacity="0.6"/>
+              <rect x="320" y="22" width="40" height="14" rx="3" fill="#ffffff" opacity="0.6"/>
+              <rect x="40" y="100" width="200" height="20" rx="3" fill="#ffffff"/>
+              <rect x="40" y="130" width="280" height="10" rx="2" fill="#ffffff" opacity="0.6"/>
+              <rect x="40" y="148" width="240" height="10" rx="2" fill="#ffffff" opacity="0.6"/>
+              <rect x="40" y="180" width="110" height="36" rx="6" fill="#f0b849"/>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Design</span>
+            <h3>Lakeside Law Firm</h3>
+            <p>Modern WordPress site for a 12-attorney firm. Lead form fills doubled.</p>
+          </div>
+        </article>
+
+        <!-- Item 6 -->
+        <article class="portfolio-item" data-category="fix">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#fff5e6"/>
+              <circle cx="200" cy="125" r="60" fill="#f0b849"/>
+              <text x="200" y="142" font-family="Arial" font-weight="800" font-size="56" text-anchor="middle" fill="#ffffff">!</text>
+              <rect x="60" y="200" width="280" height="10" rx="2" fill="#1d2327" opacity="0.2"/>
+              <rect x="100" y="218" width="200" height="8" rx="2" fill="#1d2327" opacity="0.15"/>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Bug Fix</span>
+            <h3>Plugin Conflict Resolution</h3>
+            <p>Diagnosed and fixed a checkout-breaking conflict for a $40k/mo store.</p>
+          </div>
+        </article>
+
+        <!-- Item 7 -->
+        <article class="portfolio-item" data-category="speed">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#1d2327"/>
+              <polyline points="40,200 100,170 160,140 220,90 280,70 360,40" fill="none" stroke="#f0b849" stroke-width="3"/>
+              <polyline points="40,200 100,170 160,140 220,90 280,70 360,40 360,210 40,210" fill="#f0b849" opacity="0.2"/>
+              <circle cx="360" cy="40" r="6" fill="#f0b849"/>
+              <line x1="40" y1="210" x2="360" y2="210" stroke="#646970" stroke-width="1"/>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Speed</span>
+            <h3>Core Web Vitals Pass</h3>
+            <p>Brought a high-traffic news site into the green for all CWV metrics.</p>
+          </div>
+        </article>
+
+        <!-- Item 8 -->
+        <article class="portfolio-item" data-category="design">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#0f7a5b"/>
+              <rect x="40" y="50" width="320" height="150" rx="10" fill="#ffffff"/>
+              <rect x="60" y="70" width="120" height="14" rx="3" fill="#1d2327"/>
+              <rect x="60" y="92" width="200" height="8" rx="2" fill="#646970"/>
+              <rect x="60" y="106" width="160" height="8" rx="2" fill="#646970"/>
+              <rect x="60" y="135" width="60" height="50" rx="6" fill="#0f7a5b" opacity="0.2"/>
+              <rect x="130" y="135" width="60" height="50" rx="6" fill="#0f7a5b" opacity="0.2"/>
+              <rect x="200" y="135" width="60" height="50" rx="6" fill="#0f7a5b" opacity="0.2"/>
+              <rect x="270" y="135" width="80" height="50" rx="6" fill="#0f7a5b"/>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Design</span>
+            <h3>Greenleaf Wellness</h3>
+            <p>Booking-focused WordPress site for a yoga studio. Mobile-first, fast.</p>
+          </div>
+        </article>
+
+        <!-- Item 9 -->
+        <article class="portfolio-item" data-category="ecommerce">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="#2c3338"/>
+              <rect x="30" y="30" width="160" height="100" rx="6" fill="#f0b849"/>
+              <rect x="210" y="30" width="160" height="100" rx="6" fill="#2271b1"/>
+              <rect x="30" y="150" width="340" height="70" rx="6" fill="#ffffff" opacity="0.1"/>
+              <rect x="50" y="170" width="120" height="10" rx="2" fill="#ffffff"/>
+              <rect x="50" y="188" width="180" height="6" rx="2" fill="#ffffff" opacity="0.5"/>
+              <rect x="280" y="172" width="80" height="30" rx="5" fill="#f0b849"/>
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">E-commerce</span>
+            <h3>Urban Threads Apparel</h3>
+            <p>WooCommerce store for a fashion brand. 200+ SKUs, sub-2s pages.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Want results like these?</h2>
+      <p>Tell us about your project and we'll show you exactly how we'd approach it.</p>
+      <a href="contact.html" class="btn btn-light btn-lg">Start a Conversation</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">W</span>
+            <span class="logo-text">WPFixPro</span>
+          </a>
+          <p>Custom WordPress design and expert WP fixes. Built for speed, security, and growth.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <a href="services.html">Custom Design</a>
+          <a href="services.html">Bug &amp; Error Fixes</a>
+          <a href="services.html">Speed Optimization</a>
+          <a href="services.html">Maintenance</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Get In Touch</h4>
+          <a href="mailto:hello@wpfixpro.com">hello@wpfixpro.com</a>
+          <a href="tel:+18005551234">+1 (800) 555-1234</a>
+          <a href="contact.html">Get a Quote</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WPFixPro. All rights reserved.</span>
+        <span>Built with care, not bloat.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
